@@ -98,7 +98,7 @@ ui <- fluidPage(
                 #links
                 p("Designed by Jose Fernandez", style = "color: #717d7e"),
                 actionButton(inputId='twitter', label="", icon = icon("twitter", lib = "font-awesome"), 
-                             onclick ="window.open('https://twitter.com/jfernandez__', '_blank')"),
+                             onclick ="window.open('https://x.com/the_hidden_game', '_blank')"),
                 actionButton(inputId='github', label="", icon = icon("github", lib = "font-awesome"), 
                              onclick ="window.open('https://github.com/josedv82', '_blank')"),
                 a(actionButton(inputId = "email", label = "", icon = icon("envelope", lib = "font-awesome")),
